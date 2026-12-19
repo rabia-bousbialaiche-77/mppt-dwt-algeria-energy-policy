@@ -1,5 +1,8 @@
-case,lcoe,npv,npv_gain
+item,lcoe,npv,npv_gain_vs_matching_po
 P&O reference,0.2076,13165.7686,0.0
-energy channel only,0.1957,15778.5424,2612.7738
-lifetime channel only,0.1951,14941.7541,1775.9855
-both channels,0.1836,17619.5279,4453.7593
+gross energy gain (before USD 65),0.1953,15843.5424,2677.7738
+"DWT-P&O primary case (energy channel, after USD 65)",0.1957,15778.5424,2612.7738
+"DWT-P&O with lifetime credit (upside, as originally modelled)",0.1836,17619.5279,4453.7593
+"P&O reference, horizon-corrected",0.2079,13118.0694,0.0
+"DWT-P&O primary, horizon-corrected",0.1961,15730.8433,2612.7738
+"DWT-P&O with lifetime credit, horizon-corrected",0.1845,17479.9123,4361.8429

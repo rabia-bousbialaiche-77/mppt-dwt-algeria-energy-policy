@@ -6,7 +6,8 @@ exchange_rate,135,DZD per USD,approximate 2026 average of the Bank of Algeria of
 price_subsidized,0.040,USD/kWh,blended Sonelgaz low-voltage tariff (DZD 5.40/kWh)
 price_cost_reflective,0.140,USD/kWh,economic cost benchmark
 price_diesel,0.300,USD/kWh,off-grid diesel displacement benchmark
-national_yield,1700,kWh/kWp/yr,national scaling
+national_yield,1700,kWh/kWp/yr,national scaling (assumption between the two site yields)
+national_degradation,0.007,share per yr,national average between arid and coastal sites
 gas_per_kwh,0.222,m3/kWh,gas fleet at about 44% efficiency
 emission_factor,0.459,kg CO2/kWh,IPCC (2006) default 56.1 t CO2/TJ at 44% efficiency
 gas_netback,0.30,USD/m3,export opportunity value

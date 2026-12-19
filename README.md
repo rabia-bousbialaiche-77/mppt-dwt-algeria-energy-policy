@@ -18,7 +18,7 @@ The study translates the performance of a Discrete Wavelet Transform-enhanced Pe
 | `data/` | `archetypes.csv` | Site, cost and replacement parameters of the three archetypes |
 | `data/` | `global_parameters.csv` | Lifetime, discount rate, prices, exchange rate, gas and emission factors |
 | `code/` | `model.py` | Reproduces every result table from the files in `data/` |
-| `results/` | `table3_*.csv` to `table8_*.csv` | Result tables, including all Monte Carlo draws |
+| `results/` | `table3_*.csv` to `table8_*.csv`, `table5c_*`, `table7b_*` | Result tables, including all Monte Carlo draws |
 | `figures/` | `fig1_*.png` to `fig7_*.png` | The seven figures of the manuscript (400 dpi) |
 
 ## Reproducing the results
@@ -28,14 +28,19 @@ pip install numpy pandas
 python code/model.py
 ```
 
-The script writes all tables to `results/`. Monte Carlo draws use `numpy.random.default_rng(2026)`. Composite efficiencies are computed from unrounded benchmark means, so a few relative changes differ from the manuscript in the second decimal (for example −5.62% instead of −5.65% for Jijel); no conclusion depends on this.
+The script writes all tables to `results/`. Monte Carlo draws use `numpy.random.default_rng(2026)`. All tables and figures of the revised manuscript (version 1.1.0) are produced from these outputs.
+
+## Version history
+
+- 1.1.0 (revision after peer review): the primary case credits DWT-P&O with the measured energy channel only, with the same replacement schedules for both technologies; component-lifetime credits are reported as an upside with an end-of-horizon correction (Table 10 of the manuscript); a Monte Carlo run with the efficiency gap in the certified range U(0, 0.5) pp; break-even gap by incremental cost; national scaling with a 0.5 pp row and present values.
+- 1.0.0: initial release.
 
 ## Main assumptions
 
 - 25-year lifetime, 8% real discount rate (tested from 4% to 12%), DZD 135 per USD.
 - Prices: USD 0.040/kWh (subsidized Sonelgaz tariff), USD 0.140/kWh (cost-reflective), USD 0.300/kWh (off-grid diesel displacement).
 - Incremental cost of the DWT-P&O controller: USD 65 per 10 kWp system.
-- The battery-life extension (5 to 6 years) and the inverter replacement shift (year 12 to 13) are scenario assumptions, isolated in Table 8.
+- Battery: valve-regulated lead-acid, replaced every 5 years. The battery-life extension (5 to 6 years) and the inverter replacement shift (year 12 to 13) are upside assumptions only, reported in Table 10 of the manuscript.
 - Emission factor 0.459 kg CO₂/kWh from the IPCC (2006) default for natural gas at 44% fleet efficiency.
 
 ## Source of the engineering benchmarks
