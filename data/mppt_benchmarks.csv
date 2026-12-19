@@ -1,0 +1,8 @@
+regime,condition,po_efficiency_pct,dwt_efficiency_pct,po_ripple_w,dwt_ripple_w,source
+static,load_20_ohm,94.85,97.67,2.90,1.40,Guia et al. (2026) Table 3
+static,load_50_ohm,89.20,94.52,6.50,3.30,Guia et al. (2026) Table 3
+static,load_80_ohm,83.89,93.52,9.70,3.90,Guia et al. (2026) Table 3
+dynamic,irradiance_500_wm2,92.49,94.20,2.20,1.70,Guia et al. (2026) Table 4
+dynamic,irradiance_1000_wm2,87.71,96.35,7.40,2.20,Guia et al. (2026) Table 4
+dynamic,irradiance_750_wm2,89.98,96.88,4.50,1.40,Guia et al. (2026) Table 4
+dynamic,irradiance_400_wm2,93.04,96.96,1.60,0.70,Guia et al. (2026) Table 4

@@ -1,0 +1,12 @@
+{
+  "title": "Firmware-level MPPT efficiency and distributed solar economics in Algeria: data and code",
+  "upload_type": "dataset",
+  "description": "Input data, model code, result tables (including all Monte Carlo draws) and figures for the manuscript 'Firmware-Level MPPT Efficiency, Electricity Subsidies and Distributed Solar Economics in Algeria: A Techno-Economic and Policy Assessment of Wavelet-Enhanced Tracking Control'. The model translates the tracking efficiency of a DWT-enhanced P&amp;O controller into LCOE, NPV, IRR, discounted payback and benefit-cost ratio for three 10 kWp archetypes in Algeria under subsidized, cost-reflective and diesel-displacement prices, with Monte Carlo, efficiency-transfer and national gas-saving analyses.",
+  "creators": [
+    {"name": "Bousbia Laiche, Rabia", "affiliation": "University of El Oued", "orcid": "0000-0002-0150-4310"}
+  ],
+  "keywords": ["energy policy", "maximum power point tracking", "levelized cost of electricity", "electricity subsidies", "distributed photovoltaics", "Algeria"],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "1.0.0"
+}

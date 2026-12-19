@@ -1,0 +1,13 @@
+archetype,price_regime,technology,year1_kwh,yield_25yr_mwh,lcoe_usd_kwh,lcoe_dzd_kwh,lcoe_change_pct,npv_usd,npv_gain_usd,irr_pct,dpp_years,bcr
+El-Oued on-grid,subsidized,P&O,15753,360.3,0.0831,11.22,,-6823,,,,0.481
+El-Oued on-grid,subsidized,DWT-P&O,16740,382.9,0.0783,10.57,-5.77,-6444,379.0,,,0.511
+El-Oued on-grid,cost_reflective,P&O,15753,360.3,0.0831,11.22,,9003,,17.72,7.22,1.684
+El-Oued on-grid,cost_reflective,DWT-P&O,16740,382.9,0.0783,10.57,-5.77,10373,1371.0,19.05,6.66,1.788
+Jijel on-grid,subsidized,P&O,14776,346.0,0.085,11.47,,-6783,,,,0.471
+Jijel on-grid,subsidized,DWT-P&O,15678,367.1,0.0802,10.83,-5.62,-6433,350.0,,,0.499
+Jijel on-grid,cost_reflective,P&O,14776,346.0,0.085,11.47,,8300,,16.88,7.72,1.648
+Jijel on-grid,cost_reflective,DWT-P&O,15678,367.1,0.0802,10.83,-5.62,9571,1272.0,18.11,7.12,1.746
+El-Oued off-grid,cost_reflective,P&O,14177,324.3,0.2076,28.02,,-9622,,,,0.675
+El-Oued off-grid,cost_reflective,DWT-P&O,15066,344.6,0.1836,24.78,-11.55,-6596,3026.0,,,0.763
+El-Oued off-grid,diesel,P&O,14177,324.3,0.2076,28.02,,13166,,17.16,7.34,1.445
+El-Oued off-grid,diesel,DWT-P&O,15066,344.6,0.1836,24.78,-11.55,17620,4454.0,19.9,6.64,1.634

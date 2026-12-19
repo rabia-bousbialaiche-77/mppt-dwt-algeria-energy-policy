@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Firmware-level MPPT efficiency and distributed solar economics in Algeria: data and code"
+version: 1.0.0
+date-released: 2026-12-19
+license: CC-BY-4.0
+authors:
+  - family-names: "Bousbia Laiche"
+    given-names: "Rabia"
+    affiliation: "University of El Oued"
+    orcid: "https://orcid.org/0000-0002-0150-4310"
+keywords:
+  - energy policy
+  - maximum power point tracking
+  - levelized cost of electricity
+  - electricity subsidies
+  - distributed photovoltaics
+  - Algeria

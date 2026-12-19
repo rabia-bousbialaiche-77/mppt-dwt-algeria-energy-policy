@@ -1,0 +1,4 @@
+archetype,mean_lcoe_po,mean_lcoe_dwt,mean_lcoe_change_pct,p5_lcoe_change,p95_lcoe_change,mean_npv_gain,p5_npv_gain,p95_npv_gain,share_npv_gain_positive
+El-Oued off-grid,0.2141,0.189,-11.6921,-15.1151,-8.3451,4479.3016,2865.5198,6222.0557,1.0
+El-Oued on-grid,0.0868,0.0815,-6.0558,-9.5826,-2.6175,1404.5309,604.7141,2243.5147,1.0
+Jijel on-grid,0.0886,0.0832,-6.0434,-9.6204,-2.6411,1336.6141,577.547,2139.5771,1.0

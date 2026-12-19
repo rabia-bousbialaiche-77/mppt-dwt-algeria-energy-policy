@@ -1,0 +1,5 @@
+case,lcoe,npv,npv_gain
+P&O reference,0.2076,13165.7686,0.0
+energy channel only,0.1957,15778.5424,2612.7738
+lifetime channel only,0.1951,14941.7541,1775.9855
+both channels,0.1836,17619.5279,4453.7593

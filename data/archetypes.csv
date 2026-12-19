@@ -1,0 +1,4 @@
+archetype,ghi_kwh_m2_yr,pre_mppt_yield_kwh_kwp_yr,static_weight,dynamic_weight,degradation_pct_yr,capex_base_usd,incremental_capex_usd,om_pct_capex,inverter_cost_usd,inverter_year_po,inverter_year_dwt,battery_cost_usd,battery_years_po,battery_years_dwt,benchmark_price_usd_kwh
+El-Oued on-grid,2050,1750.6,0.55,0.45,0.75,10500,65,1.8,1600,12,13,0,,,0.14
+Jijel on-grid,1810,1636.6,0.35,0.65,0.55,10500,65,1.5,1600,12,13,0,,,0.14
+El-Oued off-grid,2050,1575.5,0.55,0.45,0.75,17500,65,2.0,2000,12,13,4500,5;10;15;20,6;12;18,0.30
