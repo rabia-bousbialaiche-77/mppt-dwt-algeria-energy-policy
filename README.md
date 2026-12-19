@@ -1,8 +1,8 @@
 # Firmware-level MPPT efficiency and distributed solar economics in Algeria: data and code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25424427.svg)](https://doi.org/10.5281/zenodo.25424427)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25425321.svg)](https://doi.org/10.5281/zenodo.25425321)
 
-Cite this dataset as: Bousbia Laiche, R. (2026). *Firmware-level MPPT efficiency and distributed solar economics in Algeria: Data and code* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25424427
+Cite this dataset as: Bousbia Laiche, R. (2026). *Firmware-level MPPT efficiency and distributed solar economics in Algeria: Data and code* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25425321
 
 This repository holds the input data, model code, result tables and figures for the manuscript:
 
